@@ -1,6 +1,6 @@
 # mis-antigravity-skills
 
-Copia de respaldo de mis 45 skills de Antigravity (`.agents/skills/`).
+Copia de respaldo de mis 106 skills de Antigravity (`.agents/skills/`).
 
 ## Instalación rápida
 
